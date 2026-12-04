@@ -19,4 +19,4 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=DineshKuppan)](https://github-readme-stats.vercel.app/api?username=DineshKuppan)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=DineshKuppan)](https://github-stats-extended.vercel.app/api?username=DineshKuppan)
