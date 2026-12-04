@@ -1,21 +1,76 @@
-### Hi, I'm Dinesh 👋 (backend, mostly)
+<div align="center">
 
-A backend engineer who likes systems that stay up, stay fast and stay boring in production. 15+ years in, I'm now most interested in what happens when you put LLM agents on top of that infrastructure.
+### Staff Backend Engineer · Agentic AI · Distributed Systems · Fintech
 
-- 🔭 I'm a Staff Backend Engineer building agentic workflows and distributed backend services for fintech and enterprise platforms.
-- 🧰 Previously, I led teams building GenAI-powered platforms, developer tooling and high-throughput gaming services.
-- 🛠️ I build and maintain a few side projects:
-    - [Argus Log Processor](https://github.com/DineshKuppan/argus-log-processor) is a multi-tenant log service in Java and Spring Boot. It processes 10GB files in a 4GB container at about 810MB peak heap. It has crash-safe checkpoints, and Parquet with ZSTD archives are 14.6× smaller.
-    - [Semantic Code Indexing](https://github.com/DineshKuppan/semantic-code-indexing) is natural-language code search and similarity. It uses Tree-sitter, CodeBERT and Vespa.ai, with a CLI and a Python API.
-- 🌱 I'm currently learning Rust for high-performance services, local LLM inference, and RAG with knowledge graphs
-- 💬 Ask me about: distributed systems, Java/Spring Boot, payment and fintech backends, Kafka and Redis, agentic AI and MCP, system design interviews
-- ⚡ Fun fact: Payments, gaming and AI agents look like different worlds, but the failure modes are the same (retries, idempotency, backpressure), just with different names.
+15+ years building backends that stay up, stay fast and stay boring in production.
 
-**Tech I reach for:** Java · Python · TypeScript · Rust · Go · Kafka · Redis · PostgreSQL · AWS/GCP · Kubernetes · OpenTelemetry
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dineshkumar-kuppan)
+[![Website](https://img.shields.io/badge/Website-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://dineshkuppan.dev/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:email2dineshkuppan@gmail.com)
 
-You can find me on
-- LinkedIn -> [here](https://www.linkedin.com/in/dineshkumar-kuppan)
-- Website / blog -> [here](https://dineshkuppan.dev/)
-- Email -> email2dineshkuppan@gmail.com
+</div>
+
+---
+
+## 🔭 What I do
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**Agentic platforms**
+LLM agents, MCP tools and workflow orchestration on top of enterprise systems.
+
+</td>
+<td width="50%" valign="top">
+
+**Distributed backends**
+Payments, high-throughput services and event-driven architecture.
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+**Platform engineering**
+GitOps, LLMOps, observability and developer tooling.
+
+</td>
+<td valign="top">
+
+**Technical leadership**
+Mentoring, production readiness and cross-functional delivery.
+
+</td>
+</tr>
+</table>
+
+## 🛠️ Featured projects
+
+| Project | Highlights | Stack |
+|---|---|---|
+| [**Argus Log Processor**](https://github.com/DineshKuppan/argus-log-processor) | 10GB files in a 4GB container at about 810MB peak heap. Crash-safe checkpoints. 14.6× smaller archives. 250+ tests. | ![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white) ![Spring](https://img.shields.io/badge/Spring_Boot-6DB33F?logo=springboot&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white) ![S3](https://img.shields.io/badge/S3-569A31?logo=amazons3&logoColor=white) |
+| [**Semantic Code Indexing**](https://github.com/DineshKuppan/semantic-code-indexing) | Natural-language code search and similarity, with a modular parse, embed and retrieve pipeline. | ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white) |
+
+## 🧰 Tech stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,spring,python,fastapi,ts,nodejs,rust,go,kafka,redis,postgres,elasticsearch,aws,gcp,docker,kubernetes,grafana,prometheus&perline=9" alt="Tech stack" />
+</p>
+
+## 🌱 Currently exploring
+
+Rust for high-performance services · local LLM inference · RAG and knowledge graphs
+
+## 💬 Ask me about
+
+Distributed systems · Java/Spring Boot · payment backends · Kafka and Redis · agentic AI and MCP · system design interviews
+
+<details>
+<summary>⚡ Fun fact</summary>
+
+Payments, gaming and AI agents look like different worlds, but the failure modes are the same (retries, idempotency, backpressure), just with different names.
+
+</details>
 
 [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=DineshKuppan)](https://github-stats-extended.vercel.app/api?username=DineshKuppan)
